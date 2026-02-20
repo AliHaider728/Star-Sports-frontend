@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { BASE_URL } from "../utiles/URLs";
 import {
   Send,
   Phone,
@@ -69,7 +70,7 @@ const handleSubmit = async (e) => {
 
   setLoading(true);
   try {
-    const res = await fetch("http://localhost:4000/contact", {
+    const res = await fetch(`${BASE_URL}/contact`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({

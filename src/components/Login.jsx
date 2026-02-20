@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Mail, Lock, ArrowRight, User } from "lucide-react";
 import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
+import { BASE_URL } from "../utiles/URLs";
 
 const FloatingInput = ({ label, type = "text", icon: Icon, value, onChange, error, name }) => {
   const [isFocused, setIsFocused] = useState(false);
@@ -112,7 +113,7 @@ export default function LoginPage() {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://localhost:4000/login", {
+      const res = await axios.post(`${BASE_URL}/login`, {
         email: form.email,
         password: form.password,
       });

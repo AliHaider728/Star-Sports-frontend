@@ -2,6 +2,7 @@ import React, { useState, useRef , useEffect  } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronRight, MapPin, AlertCircle, Info, Users, Clock, Lock } from 'lucide-react';
 import logo from "../assets/vocture.png";
+import { BASE_URL } from '../utiles/URLs';
 
 const countries = [
   { name: 'Pakistan', code: '+92', flag: '🇵🇰' },
@@ -114,7 +115,7 @@ const BookingPage = () => {
 
   const fetchSeats = async () => {
     try {
-      const response = await fetch('http://localhost:4000/available-seats');
+      const response = await fetch(`${BASE_URL}/available-seats`);
       const data = await response.json();
       setAvailableSeats(data);
     } catch (error) {
@@ -141,7 +142,7 @@ const BookingPage = () => {
     };
 
     try {
-      const response = await fetch('http://localhost:4000/bookings', {
+      const response = await fetch(`${BASE_URL}/bookings`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(finalData)

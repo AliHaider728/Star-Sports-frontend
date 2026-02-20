@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
+import { BASE_URL } from "../utiles/URLs";
 import {
   User,
   Mail,
@@ -155,7 +156,7 @@ export default function RegistrationPage() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:4000/register", {
+      const res = await fetch(`${BASE_URL}/register`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form)

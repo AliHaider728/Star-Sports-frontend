@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import Swal from 'sweetalert2';
+import { BASE_URL } from '../utiles/URLs';
 
 import { motion, AnimatePresence } from 'framer-motion';
 import {
@@ -16,7 +17,7 @@ const AdminDashboard = () => {
   const fetchData = async () => {
     setLoading(true);
     try {
-      const res = await axios.get('http://localhost:4000/stadium/admin/bookings');
+      const res = await axios.get(`${BASE_URL}/stadium/admin/bookings`);
       setData(res.data);
     } catch (err) {
       console.log("Error fetching bookings:", err.message);
@@ -43,7 +44,7 @@ const AdminDashboard = () => {
 
     if (result.isConfirmed) {
       try {
-        await axios.delete(`http://localhost:4000/stadium/bookings/${id}`);
+        await axios.delete(`${BASE_URL}/stadium/bookings/${id}`);
         Swal.fire('Deleted!', 'Booking has been deleted.', 'success');
         fetchData();
       } catch (err) {

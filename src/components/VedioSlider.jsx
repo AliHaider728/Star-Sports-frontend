@@ -1,13 +1,20 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import img1 from "../assets/ct-1.jpg";
+import img2 from "../assets/ft-2.jpg";
+import img3 from "../assets/bd-1.jpg";
+import img4 from "../assets/football.jpeg";
+import img5 from "../assets/cricket.jpeg";
+import img6 from "../assets/bad-1.jpg";
+import vedio1 from "../assets/bg.mp4"
 
 const slides = [
-  { id: 1, title: "CRICKET", img: "./src/assets/ct-1.jpg" },
-  { id: 2, title: "FOOTBALL", img: "./src/assets/ft-2.jpg" },
-  { id: 3, title: "BADMINTON", img: "./src/assets/bd-1.jpg" },
-  { id: 4, title: "FOOTBALL", img: "./src/assets/football.jpeg" },
-  { id: 5, title: "CRICKET", img: "./src/assets/cricket.jpeg" },
-  { id: 6, title: "BADMINTON", img: "./src/assets/bad-1.jpg" },
+  { id: 1, title: "CRICKET", img: img1 },
+  { id: 2, title: "FOOTBALL", img: img2 },
+  { id: 3, title: "BADMINTON", img: img3 },
+  { id: 4, title: "FOOTBALL", img: img4 },
+  { id: 5, title: "CRICKET", img: img5 },
+  { id: 6, title: "BADMINTON", img: img6 },
 ];
 
 const infiniteSlides = [...slides, ...slides, ...slides];
@@ -19,7 +26,7 @@ export default function SmoothUltraSlider() {
     <div className="relative w-full h-screen overflow-hidden bg-black flex items-center justify-center">
       <div className="absolute inset-0">
         <video
-          src="./src/assets/bg.mp4" 
+          src={vedio1} 
           autoPlay
           muted
           loop

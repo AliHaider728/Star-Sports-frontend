@@ -1,5 +1,15 @@
 import React, { useState, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import vedio2 from "../assets/cricket-1.mp4";
+import vedio3 from "../assets/cricket-22.mp4";
+import vedio5 from "../assets/football1.mp4";
+import vedio6 from "../assets/football.mp4";
+import vedio7 from "../assets/football2.mp4";
+import vedio8 from "../assets/badminton-2.mp4";
+import vedio9 from "../assets/badmintom-1.mp4";
+import vedio10 from "../assets/badminton-3.mp4";
+import vedio11 from "../assets/cricket-12.mp4";
+
 import { 
     X, ChevronRight, ChevronLeft, Target, Shield, Zap, 
     Lock, Play, Pause, Trophy, Activity, Award, 
@@ -14,10 +24,10 @@ const sportsContent = [
         info: "Cricket improves endurance, hand-eye coordination, and team spirit.",
         benefits: ["Full Body Workout", "Strategic Thinking", "High Agility"],
         start: "09:00", end: "10:30",
-        mainVideo: "./src/assets/cricket-1.mp4", 
+        mainVideo: vedio2, 
         galleryVideos: [
-            "./src/assets/cricket-22.mp4",
-            "https://cdn.coverr.co/videos/coverr-cricket-stadium-1560/1080p.mp4",
+            vedio3,
+            vedio11,
         ],
         color: "bg-white",
         text: "text-black",
@@ -30,10 +40,10 @@ const sportsContent = [
         info: "Football is the ultimate cardio challenge that builds strength and speed.",
         benefits: ["Cardio Health", "Lower Body Strength", "Social Bonding"],
         start: "19:00", end: "20:30",
-        mainVideo: "./src/assets/football1.mp4",
+        mainVideo: vedio5,
         galleryVideos: [
-            "./src/assets/football.mp4",
-            "./src/assets/football2.mp4",
+            vedio6,
+            vedio7,
         ],
         color: "bg-black",
         text: "text-white",
@@ -46,10 +56,10 @@ const sportsContent = [
         info: "Fastest racket sport that keeps your reflexes sharp.",
         benefits: ["Reflex Action", "Weight Loss", "Flexibility"],
         start: "14:00", end: "15:30",
-        mainVideo: "./src/assets/badminton-2.mp4",
+        mainVideo: vedio8,
         galleryVideos: [
-            "./src/assets/badmintom-1.mp4",
-            "./src/assets/badminton-3.mp4",
+            vedio9,
+            vedio10,
         ],
         color: "bg-orange-400",
         text: "text-black",
